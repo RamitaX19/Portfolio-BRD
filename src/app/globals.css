@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #161616;
+  --color-cream: #f0ebe1;
+  --color-sand: #e2d8c3;
+  --color-gold: #b5a37f;
+  --color-bone: #f9f6f0;
+  --color-taupe: #5a554b;
+
+  --font-sans: var(--font-montserrat);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-bone);
+}
